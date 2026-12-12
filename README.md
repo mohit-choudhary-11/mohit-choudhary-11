@@ -41,4 +41,4 @@ Currently looking for **Java / Software Development Internship** opportunities w
 
 > *"Final year hai, ab mehnat hi placement hai."* 💪
 
-[image](https://komarev.com/ghpvc/?username=mohit-choudhary-11&color=0e75b6&style=flat)
+![](https://komarev.com/ghpvc/?username=mohit-choudhary-11&color=0e75b6&style=flat)
