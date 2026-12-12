@@ -1,36 +1,44 @@
-# Hi there, I'm Mohit Choudhary 👋
+# Hi , I'm Mohit Choudhary 😊
 
-### 🚀 Aspiring Developer | B.Tech Student | Tech Enthusiast
+### 🎓 Final Year B.Tech CSE Student | Java Developer | Seeking Internship Opportunities
 
-I'm a B.Tech student from India, passionate about building cool things with code and learning new technologies every day.
+I'm a Final Year B.Tech Computer Science student from Himachal Pradesh, India. I love solving problems with Java and building real projects that actually work.
 
-Currently focused on strengthening my fundamentals and building real projects.
+Currently looking for **Java / Software Development Internship** opportunities where I can learn and contribute.
 
 ---
 
-### 🛠️ Tech I'm Learning
+### 🛠️ Tech Stack
 - **Language:** Java ☕
-- **Currently Learning:** Data Structures & Algorithms in Java
+- **Core:** OOPs, Data Structures & Algorithms, DBMS, SQL
 - **Tools:** Git, GitHub, VS Code
-- **Next Goal:** Web Development with Java
+- **Currently Learning:** Advanced DSA in Java + Web Development
 
 ---
 
-### 🎯 My Goals
-- 🌱 Learning Data Structures & Algorithms in Java
-- 💻 Building 5+ real projects in Java
-- 🚀 Contributing to Open Source
-- 📈 Growing consistently every day
+### 💻 Featured Project
+**🏧 ATM Management System - Java**
+- Built a complete ATM system using Core Java & OOPs concepts
+- Features: Balance Check, Cash Withdrawal, Deposit, PIN Validation
+- Learned: File handling, Exception handling, Real-world logic building
+
+---
+
+### 🎯 Currently Focused On
+- 🌱 Mastering DSA in Java for Interviews
+- 💻 Building 2 more Java projects for Internship
+- 💼 Applying for Java Internships
+- 📈 Improving problem-solving daily
 
 ---
 
 ### 🤝 Connect With Me
 - 💼 LinkedIn: [Mohit Choudhary](https://www.linkedin.com/in/mohit-choudhary-11)
 - 📧 Email: mohitchoudhary4600@gmail.com
+- 📍 Una, Himachal Pradesh, India
 
 ---
 
-> *"Consistency beats motivation. Code every day."* 💪
+> *"Final year hai, ab mehnat hi placement hai."* 💪
 
-![](https://komarev.com/ghpvc/?username=mohit-choudhary-11&color=0e75b6&style=flat)
-
+[image](https://komarev.com/ghpvc/?username=mohit-choudhary-11&color=0e75b6&style=flat)
