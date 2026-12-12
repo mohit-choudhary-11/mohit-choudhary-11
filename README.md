@@ -11,7 +11,7 @@ Currently focused on strengthening my fundamentals and building real projects.
 ### 🛠️ Tech I'm Learning
 - **Language:** Java ☕
 - **Currently Learning:** Data Structures & Algorithms in Java
-- **Tools:** Git, 【entity-GitHub¦canonical_name=GitHub】, VS Code
+- **Tools:** Git, GitHub, VS Code
 - **Next Goal:** Web Development with Java
 
 ---
