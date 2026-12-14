@@ -24,6 +24,18 @@ Currently looking for **Java / Software Development Internship** opportunities w
 
 ---
 
+### 🧑‍🎓STUDENT-MANAGEMENT-SYSTEM
+
+- College ke liye complete Student Record System.
+
+---
+
+### 🚜APMA-KHET-PROJECT
+
+- Real-life Farming Calculator for Punjab Farmers. Isse pata chalta hai khet me fayda hua ya nuksaan!
+
+---
+
 ### 🎯 Currently Focused On
 - 🌱 Mastering DSA in Java for Interviews
 - 💻 Building 2 more Java projects for Internship
