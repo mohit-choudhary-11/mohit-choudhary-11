@@ -36,8 +36,7 @@ Currently looking for **Java / Software Development Internship** opportunities w
 
 ---
 
-AND 10 MORE PROJECTS
-
+### 🤫AND 10 MORE PROJECTS
 ---
 
 ### 🎯 Currently Focused On
