@@ -36,6 +36,10 @@ Currently looking for **Java / Software Development Internship** opportunities w
 
 ---
 
+AND 10 MORE PROJECTS
+
+---
+
 ### 🎯 Currently Focused On
 - 🌱 Mastering DSA in Java for Interviews
 - 💻 Building 2 more Java projects for Internship
