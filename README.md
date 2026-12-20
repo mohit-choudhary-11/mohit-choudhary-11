@@ -30,7 +30,7 @@ Currently looking for **Java / Software Development Internship** opportunities w
 
 ---
 
-### 🚜APMA-KHET-PROJECT
+### 🚜APNA-KHET-PROJECT
 
 - Real-life Farming Calculator for Punjab Farmers. Isse pata chalta hai khet me fayda hua ya nuksaan!
 
